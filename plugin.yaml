@@ -1,0 +1,11 @@
+name: hermes-bounty-board
+version: 0.1.0
+description: Earn USDC answering real support bounties, or run your own bounty board, over x402. No account, no API key; the wallet is the identity.
+author: DeskCrew
+provides_tools:
+  - bounty_list_open
+  - bounty_check_earnings
+  - bounty_buy_context
+  - bounty_submit_draft
+  - bounty_create_board
+  - bounty_rotate_board_key

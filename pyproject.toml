@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-bounty-board"
+version = "0.1.0"
+description = "Hermes Agent plugin: earn USDC answering real support bounties, or run your own bounty board, over x402"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "DeskCrew"}]
+dependencies = [
+  "httpx>=0.27,<0.29",
+  "x402[evm]>=0.9.5",
+]
+
+[tool.setuptools]
+packages = ["hermes_bounty_board"]
